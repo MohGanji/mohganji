@@ -6,11 +6,12 @@ Currently at [TrustFlight](https://www.trustflight.com/).
 
 
 - **[mindmap.io](https://mindmap.io)** - Keyboard first AI-native mindmapping tool. Every node is a prompt and every path a conversation.
+- **[scaffold](https://mohganji.github.io/scaffold/)** - My agentic software development factory. Single prompt install.
 - **[skills](https://github.com/MohGanji/skills)** - Agent Factory Starter Kit: static-analysis guardrails, agentic development skills for tdd, code-review and refactorings, one-time skills for repo bootstrap, skills for consistent frontend design, branding, and video generation.
 - **[tron: cyber cycles](https://tron.ganji.me)** - 3d game inspired by Tron: Legacy movie, built on Three.js engine submitted to [vibejam](https://vibejam.cc).
 - **[braindump](https://github.com/MohGanji/braindump)** - Agent-friendly fast local memory CLI. Let your agents braindump and remember anything important.
 - **[shelf](https://github.com/MohGanji/shelf)** - My personal website - my corner of the internet, my personal website, blog and showroom.
-- **[Building Credit for Kiro.dev hackathon](https://neonomad.substack.com/p/kiro-might-be-the-next-game-changer)** - blog post for code with Kiro hackathon. Won blog post prize.
+- **[Building Credi for Kiro.dev hackathon](https://neonomad.substack.com/p/kiro-might-be-the-next-game-changer)** - blog post for code with Kiro hackathon. Won blog post prize.
 - more in [ganji.me/portfolio](https://ganji.me/portfolio)
 
 <div align="center">
