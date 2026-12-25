@@ -1,4 +1,4 @@
-Master's in Computer Science at SFU, 10+ years coding. 
+Master's in Computer Science at SFU, 10+ years building software. 
 Currently at [TrustFlight](https://www.trustflight.com/).
 
 
